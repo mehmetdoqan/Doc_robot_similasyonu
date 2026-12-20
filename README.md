@@ -1,4 +1,5 @@
 # Doc ile rota
+https://mehmetdoqan.github.io/Doc_robot_similasyonu/
 
 Clementoni Doc robotuyla yapılan kodlama dersleri için akıllı tahta simülasyonu (6-8 yaş).
 Öğretmen kartları tahtada sorar, sınıf Doc'un tuşlarıyla rotayı yazar, robot matta adım adım yürür.
